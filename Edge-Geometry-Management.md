@@ -11,3 +11,7 @@ Source code:
 
   - [qanEdgeItem.h](https://github.com/cneben/QuickQanava/blob/master/src/qanEdgeItem.h#L60)
   
+TODO:
+  - [ ] Add support for circle and rect shape items (with open mode).
+  - [ ] Use a QML Loader for loading src/dst shape geometry in EdgeTemplate.qml
+  - [ ] Split code for src/dst shape generation and add "smart updating" when an edge item property change (regenerate only src or dst geometry using current geometry cache instead of calling updateItem())
