@@ -10,7 +10,7 @@ Generating edge geometry efficiently has a critical impact on performances, sinc
 
 Concrete visual item for the edge is a QML component inheriting from `qan::EdgeItem` (or `Qan.EdgeItem`). Default component is `Qan.Edge`, to ease creation of custom edge, the visual part of `Qan.Edge` is delegated to a "QML template", the default version is `Qan.EdgeTemplate`, it embed QtQuick.Shapes items and connect them to geometry properties in `qan::EdgeItem` (for example for "curved edges", a QtQuick.Shapes PathCubic is connected to properties `qan::EdgeItem::c1` and `c2` modelling bezier curve controls points.
 
-![Edge Geometry Generation](https://github.com/cneben/QuickQanava/blob/develop/doc/web/docs/internals/edge_item-geometry.png)
+![Edge Geometry Generation](https://github.com/cneben/QuickQanava/master/doc/web/docs/internals/edge_item-geometry.png)
 
 - dstA1/dstA2/dstA3 are generated in `EdgeItem::generateArrowGeometry()`
 
@@ -18,5 +18,5 @@ Source code:
   - [qanEdgeItem.h](https://github.com/cneben/QuickQanava/blob/master/src/qanEdgeItem.h#L60)
 
 ### Ortho Edges
-
+![](https://raw.githubusercontent.com/cneben/QuickQanava/master/doc/web/docs/internals/edge_item-ortho.png)
 
