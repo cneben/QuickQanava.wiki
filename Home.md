@@ -6,7 +6,7 @@ User documentation is available at: http://cneben.github.io/QuickQanava/index.ht
 
 - [Edge geometry](https://github.com/cneben/QuickQanava/wiki/Edge-Geometry-Management)
 
-## Sponsorship proposal
+## Sponsorship proposals
 
 ### GraphView and grid
 
